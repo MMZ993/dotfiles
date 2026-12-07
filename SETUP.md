@@ -58,6 +58,9 @@ installed_software:
     - name: pi
       install: curl -fsSL https://pi.dev/install.sh | sh
       purpose: Installs the Pi-managed CLI under ~/.pi/agent/bin
+    - name: herdr-pi-integration
+      install: herdr integration install pi
+      purpose: Writes the Herdr agent-state extension to ~/.pi/agent/extensions/herdr-agent-state.ts so Herdr tracks Pi agent state (idle/working/blocked) and restores sessions
 
   # Via ansible playbooks (run after ansible is installed)
   ansible_system_packages:
@@ -116,6 +119,10 @@ installed_software:
         version: latest
       - name: tmux
         version: latest
+      - name: herdr
+        version: latest
+        install_via: mise (github:herdrdev/herdr)
+        note: Terminal multiplexer/session server for coding agents (tmux replacement). The registry alias `herdr` needs mise >= 2026.12; the github backend works on older mise. Multi-machine via `herdr machine add`; phone/desktop-browser access via Ovis.
       - name: starship
         version: latest
       - name: vivid
