@@ -61,7 +61,7 @@ installed_software:
       purpose: Installs the Pi-managed CLI under ~/.pi/agent/bin
     - name: herdr-core
       install: curl -fsSL https://releases.herdr.dev/core/install.sh | sh
-      purpose: Installs Herdr Core (headless server + `hc` CLI) into ~/.local/bin; evaluated alongside the Herdr TUI, update via `hc update`
+      purpose: Installs Herdr Core (headless server + `hc` CLI) into ~/.local/bin; the primary terminal workspace, used by pi-config skills for subagents and background commands. Update via `hc update`. The Herdr TUI (mise) is still installed but optional
 
   # Via ansible playbooks (run after ansible is installed)
   ansible_system_packages:
@@ -346,7 +346,7 @@ configs:
     install: managed via https://pi.dev/install.sh
     update: pi update
     config: dot_pi/agent/settings.json
-    append_system_prompt: dot_pi/agent/APPEND_SYSTEM.md
+    note: system prompt guidance, skills, prompts and extensions come from the pi-config package (no local APPEND_SYSTEM.md)
     packages:
       - pi-effort 0.0.5 (npm package, pinned)
       - pi-config 5.0 (GitLab package: gitlab.mmz.sh/mmz-personal/pi-config; prompts, skills, and extensions; subagents and background commands run through herdr-core `hc`, no tmux)
