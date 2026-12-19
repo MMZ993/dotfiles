@@ -1,7 +1,7 @@
 {
   "theme": "tokyonight",
-  "defaultProvider": "openai-codex",
-  "defaultModel": "gpt-6-luna",
+  "defaultProvider": "zai-coding-cn",
+  "defaultModel": "glm-5.4",
   "defaultThinkingLevel": "low",
   "compaction": {
     "enabled": true,
@@ -10,6 +10,6 @@
   },
   "packages": [
     "npm:pi-effort@0.0.5",
-    "git:gitlab.mmz.sh/mmz-personal/pi-config@4.1"
+    "git:gitlab.mmz.sh/mmz-personal/pi-config@5.0"
   ]
 }

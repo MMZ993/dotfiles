@@ -349,7 +349,7 @@ configs:
     append_system_prompt: dot_pi/agent/APPEND_SYSTEM.md
     packages:
       - pi-effort 0.0.5 (npm package, pinned)
-      - pi-config 3.2 (GitLab package: gitlab.mmz.sh/mmz-personal/pi-config; prompts, skills, and safety-net extension)
+      - pi-config 5.0 (GitLab package: gitlab.mmz.sh/mmz-personal/pi-config; prompts, skills, and extensions; subagents and background commands run through herdr-core `hc`, no tmux)
 
   neovim:
     base: LazyVim
