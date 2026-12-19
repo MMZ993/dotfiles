@@ -8,6 +8,7 @@ installed_software:
     - mise via curl script
     - gh via curl script
     - pi via managed installer
+    - herdr-core (hc) via managed installer
     - ansible_system_packages (docker, nvtop, etc.) via ansible playbook
     - mise_tools via mise install
 
@@ -61,6 +62,9 @@ installed_software:
     - name: herdr-pi-integration
       install: herdr integration install pi
       purpose: Writes the Herdr agent-state extension to ~/.pi/agent/extensions/herdr-agent-state.ts so Herdr tracks Pi agent state (idle/working/blocked) and restores sessions
+    - name: herdr-core
+      install: curl -fsSL https://releases.herdr.dev/core/install.sh | sh
+      purpose: Installs Herdr Core (headless server + `hc` CLI) into ~/.local/bin; evaluated alongside the Herdr TUI, update via `hc update`
 
   # Via ansible playbooks (run after ansible is installed)
   ansible_system_packages:

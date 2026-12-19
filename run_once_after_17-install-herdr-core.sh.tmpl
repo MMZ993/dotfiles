@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+# Install Herdr Core (headless core + `hc` CLI) via the official managed installer.
+# Evaluated alongside the Herdr TUI (mise: github:herdrdev/herdr) - keep both for now.
+# Installs to ~/.local/bin/herdr-core (+ ~/.local/bin/hc if no `hc` exists).
+# Update later with: `hc update`
+
+if [ -x "$HOME/.local/bin/herdr-core" ]; then
+    echo "Herdr Core already present."
+    exit 0
+fi
+
+curl -fsSL https://releases.herdr.dev/core/install.sh | sh
