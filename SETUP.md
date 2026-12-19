@@ -59,9 +59,6 @@ installed_software:
     - name: pi
       install: curl -fsSL https://pi.dev/install.sh | sh
       purpose: Installs the Pi-managed CLI under ~/.pi/agent/bin
-    - name: herdr-pi-integration
-      install: herdr integration install pi
-      purpose: Writes the Herdr agent-state extension to ~/.pi/agent/extensions/herdr-agent-state.ts so Herdr tracks Pi agent state (idle/working/blocked) and restores sessions
     - name: herdr-core
       install: curl -fsSL https://releases.herdr.dev/core/install.sh | sh
       purpose: Installs Herdr Core (headless server + `hc` CLI) into ~/.local/bin; evaluated alongside the Herdr TUI, update via `hc update`
