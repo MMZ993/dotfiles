@@ -234,7 +234,7 @@ ansible/
 
 **Common Packages** (installed on all distros):
 
-- `curl`, `git`, `xclip`, `wl-clipboard`, `unzip`, `nmap`
+- `curl`, `git`, `git-lfs`, `xclip`, `wl-clipboard`, `unzip`, `nmap`
 
 **Distro-Specific Packages**:
 

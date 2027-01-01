@@ -25,3 +25,8 @@
 	last = log -1 HEAD
 [credential "https://gitlab.mmz.sh"]
 	helper = !glab auth git-credential
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true

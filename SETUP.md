@@ -66,6 +66,7 @@ installed_software:
   # Via ansible playbooks (run after ansible is installed)
   ansible_system_packages:
     common:
+      - git-lfs
       - xclip
       - wl-clipboard
       - unzip
@@ -253,6 +254,7 @@ installed_software:
 configs:
   git:
     global_excludes: ~/.gitignore_global
+    lfs_filter: enabled (filter.lfs clean/smudge/process, required)
     pull_rebase: true
     rebase_autostash: true
     default_branch: main

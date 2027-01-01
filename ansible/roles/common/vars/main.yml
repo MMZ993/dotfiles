@@ -3,6 +3,7 @@
 common_packages:
   - curl
   - git
+  - git-lfs
   - xclip
   - wl-clipboard
   - unzip
